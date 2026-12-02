@@ -50,7 +50,7 @@ Built to catch errors before they reach review or reporting, keep records audit-
 
 ## 🛠️ Projects
 
-Built in 2023 and updated regularly since.
+Started in 2023 and updated regularly since.
 
 These projects demonstrate practical approaches to improving data quality, standardizing workflows, and supporting audit-ready operations.
 
